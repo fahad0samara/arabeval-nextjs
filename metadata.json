@@ -1,0 +1,6 @@
+{
+  "name": "ArabEval — Arabic LLM Evaluation & Dialect Detector",
+  "description": "An offline evaluation workbench for Arabic language-model outputs featuring heuristic dialect detection, register analysis, side-by-side rubric scoring, benchmark tracking, and exportable results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
